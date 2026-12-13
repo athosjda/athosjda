@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 245" width="850" height="245" role="img" aria-label="Athos José de Araújo — Mestrando em Ciência da Computação (UFG) · Teoria dos Grafos, Pesquisa Operacional e Ciência de Dados">
+  <defs>
+    <!-- Deep Obsidian & Emerald Stratosphere Background -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090F14"/>
+      <stop offset="52%" stop-color="#0D1821"/>
+      <stop offset="100%" stop-color="#0A1F1A"/>
+    </linearGradient>
+
+    <!-- Rayquaza Emerald Aura -->
+    <radialGradient id="emeraldGlow" cx="82%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#059669" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#090F14" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Delta Gold Accent Glow -->
+    <radialGradient id="goldGlow" cx="68%" cy="78%" r="36%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#090F14" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Rayquaza Energy Stream Gradient -->
+    <linearGradient id="skyStream" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#34D399" stop-opacity="0.75"/>
+      <stop offset="75%" stop-color="#FBBF24" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <!-- Border Stroke Gradient -->
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#FBBF24" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.7"/>
+    </linearGradient>
+
+    <!-- Zygarde Hex Pattern -->
+    <pattern id="hexLattice" width="44" height="38.1" patternUnits="userSpaceOnUse">
+      <polygon points="11,1 33,1 44,19.05 33,37.1 11,37.1 0,19.05" fill="none" stroke="#10B981" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="848" height="243" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .pulse-slow {
+      animation: pulseOpacity 4.5s ease-in-out infinite;
+    }
+    .pulse-delay {
+      animation: pulseOpacity 4.5s ease-in-out 1.8s infinite;
+    }
+    .orbit-dash {
+      stroke-dasharray: 8 6;
+      animation: dashFlow 18s linear infinite;
+    }
+    @keyframes pulseOpacity {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+    @keyframes dashFlow {
+      to { stroke-dashoffset: -140; }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Layers -->
+    <rect x="0" y="0" width="850" height="245" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="850" height="245" fill="url(#hexLattice)"/>
+    <rect x="0" y="0" width="850" height="245" fill="url(#emeraldGlow)"/>
+    <rect x="0" y="0" width="850" height="245" fill="url(#goldGlow)"/>
+
+    <!-- Right-side Artistic Composition: Zygarde Hex Cells + Rayquaza Orbital Rings + Graph Theory -->
+    <g transform="translate(555, 18)">
+      <!-- Rayquaza Orbital Ring & Delta Arcs -->
+      <ellipse cx="145" cy="105" rx="118" ry="52" transform="rotate(-18 145 105)" fill="none" stroke="#FBBF24" stroke-opacity="0.32" stroke-width="1.4" class="orbit-dash"/>
+      <ellipse cx="145" cy="105" rx="92" ry="38" transform="rotate(-18 145 105)" fill="none" stroke="#34D399" stroke-opacity="0.28" stroke-width="1.2"/>
+
+      <!-- Stylized Delta Symbol (Rayquaza Mega / Emerald Motif) -->
+      <polygon points="145,26 218,154 72,154" fill="none" stroke="#FBBF24" stroke-opacity="0.22" stroke-width="1.5"/>
+
+      <!-- Zygarde Hexagonal Cells Cluster -->
+      <g stroke="#10B981" stroke-width="1.4" fill="#10B981">
+        <polygon points="145,67 167,80 167,106 145,119 123,106 123,80" fill-opacity="0.16" stroke-opacity="0.85" class="pulse-slow"/>
+        <polygon points="191,93 213,106 213,132 191,145 169,132 169,106" fill-opacity="0.10" stroke-opacity="0.55" class="pulse-delay"/>
+        <polygon points="99,93 121,106 121,132 99,145 77,132 77,106" fill-opacity="0.10" stroke-opacity="0.55"/>
+        <polygon points="145,121 167,134 167,160 145,173 123,160 123,134" fill-opacity="0.08" stroke-opacity="0.45"/>
+        <polygon points="191,41 213,54 213,80 191,93 169,80 169,54" fill-opacity="0.07" stroke-opacity="0.35"/>
+      </g>
+
+      <!-- Graph Theory Edges (Role Assignment Graph Overlay) -->
+      <g stroke="#34D399" stroke-opacity="0.7" stroke-width="1.8" stroke-linecap="round">
+        <line x1="99" y1="119" x2="145" y2="93"/>
+        <line x1="145" y1="93" x2="191" y2="119"/>
+        <line x1="145" y1="93" x2="145" y2="147"/>
+        <line x1="99" y1="119" x2="145" y2="147"/>
+        <line x1="191" y1="119" x2="145" y2="147"/>
+        <line x1="145" y1="93" x2="191" y2="67"/>
+        <line x1="99" y1="119" x2="62" y2="75" stroke-opacity="0.4"/>
+        <line x1="191" y1="119" x2="234" y2="85" stroke-opacity="0.4"/>
+      </g>
+
+      <!-- Graph Vertices (Roles: Core Red, Cell Emerald, Apex Gold) -->
+      <!-- Zygarde Core (Central Vertex) -->
+      <circle cx="145" cy="93" r="8.5" fill="#090F14" stroke="#F43F5E" stroke-width="2.5"/>
+      <circle cx="145" cy="93" r="3.5" fill="#F43F5E" class="pulse-slow"/>
+
+      <!-- Emerald Cells -->
+      <circle cx="99" cy="119" r="6.5" fill="#090F14" stroke="#34D399" stroke-width="2.2"/>
+      <circle cx="99" cy="119" r="2.6" fill="#34D399"/>
+
+      <circle cx="191" cy="119" r="6.5" fill="#090F14" stroke="#34D399" stroke-width="2.2"/>
+      <circle cx="191" cy="119" r="2.6" fill="#34D399"/>
+
+      <!-- Rayquaza Delta Gold Nodes -->
+      <circle cx="145" cy="147" r="6.5" fill="#090F14" stroke="#FBBF24" stroke-width="2.2"/>
+      <circle cx="145" cy="147" r="2.6" fill="#FBBF24" class="pulse-delay"/>
+
+      <circle cx="191" cy="67" r="5.5" fill="#090F14" stroke="#FBBF24" stroke-width="2"/>
+      <circle cx="62" cy="75" r="4" fill="#10B981" fill-opacity="0.7"/>
+      <circle cx="234" cy="85" r="4" fill="#10B981" fill-opacity="0.7"/>
+
+      <!-- Subtle Math Caption -->
+      <text x="145" y="196" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="10.5" fill="#94A3B8" letter-spacing="0.8">
+        r : G → R  ·  #384 × #718
+      </text>
+    </g>
+
+    <!-- Rayquaza Emerald-Gold Horizon Accent Line -->
+    <path d="M 42 183 L 520 183" stroke="url(#skyStream)" stroke-width="1.6" stroke-linecap="round"/>
+
+    <!-- Top Academic Eyebrow Pill -->
+    <rect x="42" y="34" width="358" height="26" rx="13" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="57" cy="47" r="3.5" fill="#34D399" class="pulse-slow"/>
+    <text x="69" y="51" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="600" fill="#6EE7B7" letter-spacing="1.1">
+      INF · UFG · BOLSISTA CNPQ · ARAÚJO, A. J.
+    </text>
+
+    <!-- Main Name (Academic Editorial Serif) -->
+    <text x="42" y="106" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700" fill="#F8FAFC" letter-spacing="-0.3">
+      Athos José de Araújo
+    </text>
+
+    <!-- Role & Affiliation -->
+    <text x="42" y="137" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#34D399">
+      Mestrando em Ciência da Computação
+    </text>
+
+    <!-- Research Areas -->
+    <text x="42" y="164" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#CBD5E1" letter-spacing="0.2">
+      Teoria dos Grafos  ·  Pesquisa Operacional  ·  Otimização Combinatória  ·  Ciência de Dados
+    </text>
+
+    <!-- Bottom Nerd / Pop-Culture Motto -->
+    <text x="42" y="210" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="11.5" fill="#FBBF24" fill-opacity="0.92">
+      &gt; Emerald Equilibrium: da elegância assintótica de Rayquaza à ordem celular de Zygarde.
+    </text>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="1" y="1" width="848" height="243" rx="16" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>

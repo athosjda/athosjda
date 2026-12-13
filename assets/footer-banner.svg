@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 76" width="850" height="76" role="img" aria-label="Rodapé Emerald Equilibrium — Athos José de Araújo">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090F14"/>
+      <stop offset="50%" stop-color="#0C1E1B"/>
+      <stop offset="100%" stop-color="#090F14"/>
+    </linearGradient>
+    <linearGradient id="footLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.1"/>
+      <stop offset="30%" stop-color="#34D399" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#FBBF24" stop-opacity="0.8"/>
+      <stop offset="70%" stop-color="#34D399" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="848" height="74" rx="12" fill="url(#footBg)" stroke="#10B981" stroke-opacity="0.32" stroke-width="1"/>
+  <line x1="60" y1="20" x2="790" y2="20" stroke="url(#footLine)" stroke-width="1.2"/>
+
+  <!-- Left & Right Hex Diamonds -->
+  <polygon points="40,38 48,32 56,38 48,44" fill="#10B981" fill-opacity="0.7"/>
+  <polygon points="794,38 802,32 810,38 802,44" fill="#FBBF24" fill-opacity="0.7"/>
+
+  <text x="425" y="42" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13.5" fill="#E2E8F0">
+    “Entre provas elegantes, grafos estruturados e o equilíbrio esmeralda — de Hoenn a Kalos.”
+  </text>
+  <text x="425" y="61" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#6EE7B7" letter-spacing="0.9">
+    ATHOS JOSÉ DE ARAÚJO  ·  INF / UFG  ·  GOIÁS, BRASIL
+  </text>
+</svg>
