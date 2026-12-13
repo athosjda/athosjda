@@ -115,7 +115,7 @@
 
 **Web & Ecossistema**  
 ![HTML5](https://img.shields.io/badge/HTML5-0B1215?style=for-the-badge&logo=html5&logoColor=F59E0B)
-![CSS3](https://img.shields.io/badge/CSS3-0B1215?style=for-the-badge&logo=css3&logoColor=38BDF8)
+![CSS3](https://img.shields.io/badge/CSS3-0B1215?style=for-the-badge&logo=css&logoColor=38BDF8)
 ![Node.js](https://img.shields.io/badge/Node.js-0B1215?style=for-the-badge&logo=nodedotjs&logoColor=34D399)
 ![Git](https://img.shields.io/badge/Git-0B1215?style=for-the-badge&logo=git&logoColor=F43F5E)
 ![GitHub](https://img.shields.io/badge/GitHub-0B1215?style=for-the-badge&logo=github&logoColor=E2E8F0)
